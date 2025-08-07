@@ -1,4 +1,4 @@
-let apiKey = "f5233e71f3c7673de9ee5bb31d11c037";
+
 
 let cityInput = document.getElementById("cityInput");
 let form = document.querySelector("form");
